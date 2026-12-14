@@ -1,0 +1,24 @@
+[
+  {
+    "id": "seller-overview-guide-2026-12",
+    "date": "2026-12-08",
+    "title": "A clearer seller overview",
+    "summary": "Get a quick guided tour of your store, products, orders and earnings.",
+    "image": "/seo-images/p_7lip2ue.webp",
+    "imageAlt": "A digital product listed on SaleEarn",
+    "highlight": "Start with the overview, then add a product and keep an eye on orders and payouts.",
+    "action": "overview",
+    "actionLabel": "Open seller overview"
+  },
+  {
+    "id": "saleearn-install-2026-12",
+    "date": "2026-12-08",
+    "title": "Keep SaleEarn one tap away",
+    "summary": "Add SaleEarn to your phone or desktop for a clean, app-like shortcut to your seller workspace.",
+    "image": "/saleearn-logo.png",
+    "imageAlt": "SaleEarn logo",
+    "highlight": "Install availability depends on the browser. We’ll show the right steps for your device.",
+    "action": "install",
+    "actionLabel": "Install SaleEarn"
+  }
+]
